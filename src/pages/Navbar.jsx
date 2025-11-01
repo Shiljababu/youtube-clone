@@ -7,7 +7,7 @@ const Navbar = ({ onToggleSidebar }) => {
 
   return (
     <header className="fixed top-0 left-0 w-full flex items-center justify-between px-3 sm:px-5 py-2 bg-[#0f0f0f] text-white z-50">
-      {/* --- MOBILE SEARCH MODE --- */}
+      {/* mobile search mode */}
       {showMobileSearch ? (
         <div className="flex items-center w-full gap-2">
           <button
@@ -29,9 +29,9 @@ const Navbar = ({ onToggleSidebar }) => {
           </div>
         </div>
       ) : (
-        /* --- DEFAULT NAVBAR MODE --- */
+      
         <>
-          {/* LEFT SECTION */}
+          {/* left portin */}
           <div className="flex items-center gap-3">
             <button
               onClick={onToggleSidebar}
@@ -49,7 +49,7 @@ const Navbar = ({ onToggleSidebar }) => {
             </div>
           </div>
 
-          {/* MIDDLE SECTION — DESKTOP SEARCH */}
+          {/* middle */}
           <div className="hidden sm:flex items-center bg-[#121212] border border-gray-600 rounded-full overflow-hidden max-w-xl w-full mx-4">
             <input
               type="text"
@@ -61,9 +61,8 @@ const Navbar = ({ onToggleSidebar }) => {
             </button>
           </div>
 
-          {/* RIGHT SECTION */}
+          {/* right */}
           <div className="flex items-center gap-2 sm:gap-3">
-            {/* Mobile Search Button */}
             <button
               onClick={() => setShowMobileSearch(true)}
               className="p-2 hover:bg-white/10 rounded-full sm:hidden"
@@ -71,23 +70,23 @@ const Navbar = ({ onToggleSidebar }) => {
               <FaSearch />
             </button>
 
-            {/* Mic Icon */}
+            {/* mic icon */}
             <button className="p-2 hover:bg-white/10 rounded-full">
               <FaMicrophone />
             </button>
 
-            {/* Create Button (like YouTube) */}
+            {/* create button */}
             <button className="flex items-center gap-1 px-3 py-1 rounded-full bg-[#272727] hover:bg-[#333]">
               <FaPlus />
               <span className="text-sm font-medium">Create</span>
             </button>
 
-            {/* Notification Bell */}
+            {/* notification bell */}
             <button className="p-2 hover:bg-white/10 rounded-full">
               <FaBell />
             </button>
 
-            {/* Profile Icon */}
+            {/* profile icon */}
             <FaUserCircle className="text-2xl cursor-pointer text-blue-400" />
           </div>
         </>

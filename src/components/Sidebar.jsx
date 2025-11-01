@@ -19,14 +19,14 @@ const Sidebar = ({ isOpen }) => {
         md:translate-x-0 md:w-56`}
     >
       <div className="mt-14 flex flex-col gap-1">
-        {/* Main Section */}
+        
         <SidebarItem icon={homeIcon} label="Home" active />
         <SidebarItem icon={shortsIcon} label="Shorts" />
         <SidebarItem icon={subsIcon} label="Subscriptions" />
 
         <hr className="border-gray-700 my-3" />
 
-        {/* You Section */}
+        
         <h3 className="text-sm font-semibold px-2 mb-1">You</h3>
         <SidebarItem icon={historyIcon} label="History" />
         <SidebarItem icon={playlistIcon} label="Playlists" />
@@ -36,7 +36,7 @@ const Sidebar = ({ isOpen }) => {
 
         <hr className="border-gray-700 my-3" />
 
-        {/* Explore Section */}
+          
         <h3 className="text-sm font-semibold px-2 mb-1">Explore</h3>
         <SidebarItem icon={shoppingIcon} label="Shopping" />
         <SidebarItem icon={musicIcon} label="Music" />

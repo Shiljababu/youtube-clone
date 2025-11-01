@@ -10,14 +10,11 @@ function LandingPage() {
 
   return (
     <div className="min-h-screen bg-[#0f0f0f] text-white">
-      {/* Navbar always visible */}
       <Navbar onToggleSidebar={toggleSidebar} />
 
       <div className="flex">
-        {/* Sidebar controlled by toggle */}
         <Sidebar isOpen={sidebarOpen} />
 
-        {/* Overlay only visible on small screens */}
         {sidebarOpen && (
           <div
             onClick={() => setSidebarOpen(false)}
@@ -25,7 +22,6 @@ function LandingPage() {
           ></div>
         )}
 
-        {/* Main content */}
         <main
           className={`flex-1 p-4 transition-all duration-300 ${
             sidebarOpen ? "md:ml-56" : "md:ml-56"
