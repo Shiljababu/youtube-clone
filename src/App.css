@@ -1,3 +1,20 @@
 body {
   overflow-x: hidden;
 }
+
+aside::-webkit-scrollbar {
+  width: 8px; 
+}
+
+aside::-webkit-scrollbar-track {
+  background: #0f0f0f;
+}
+
+aside::-webkit-scrollbar-thumb {
+  background-color: #272727;
+  border-radius: 10px;
+}
+
+aside::-webkit-scrollbar-thumb:hover {
+  background-color: #444;
+}

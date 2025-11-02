@@ -21,47 +21,48 @@ const VideoGrid = () => {
     {
       id: "Ke90Tje7VS0",
       thumbnail: thumb2,
-      title: "Building a YouTube Clone in React",
-      channel: "Code with Me",
+      title: "React Crash Course for Beginners",
+      channel: "devxtra",
       views: "540K views",
       time: "1 week ago",
     },
     {
       id: "PkZNo7MFNFg",
       thumbnail: thumb3,
-      title: "JavaScript Full Course 2025",
-      channel: "JS Mastery",
+      title: "React Crash Course for Beginners",
+      channel: "devxtra",
       views: "3.4M views",
       time: "2 weeks ago",
     },
     {
       id: "pfaSUYaSgRo",
       thumbnail: thumb4,
-      title: "Tailwind CSS in 1 Hour",
-      channel: "Web Simplified",
+      title: "React Crash Course for Beginners",
+      channel: "devxtra",
       views: "850K views",
       time: "5 days ago",
+
     },
     {
       id: "Oe421EPjeBE",
       thumbnail: thumb5,
-      title: "Node.js Backend Setup from Scratch",
-      channel: "MERN Dev",
+      title: "React Crash Course for Beginners",
+      channel: "devxtra",
       views: "1.8M views",
       time: "3 weeks ago",
     },
     {
       id: "ofTiKY74Zgk",
       thumbnail: thumb6,
-      title: "Learn MongoDB in 20 Minutes",
-      channel: "Tech Simplified",
+      title: "React Crash Course for Beginners",
+      channel: "devxtra",
       views: "620K views",
       time: "1 month ago",
     },
   ];
 
   return (
-    <div className="pt-20 p-4 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 overflow-x-hidden w-full box-border">
+    <div className="pt-20 p-4 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 overflow-hidden w-full box-border">
       {videos.map((video, i) => (
         <div
           key={i}
@@ -90,7 +91,10 @@ const VideoGrid = () => {
           </div>
 
           <div className="mt-3 flex gap-3">
-            <div className="w-10 h-10 rounded-full bg-gray-600"></div>
+
+            <div className="w-10 h-10 rounded-full object-cover bg-gray-700"></div>
+
+
             <div>
               <h3 className="text-sm font-semibold text-white line-clamp-2">
                 {video.title}
